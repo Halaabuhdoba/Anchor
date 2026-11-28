@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="#FFFFFF"
+    android:elevation="3dp">
+
+    <!-- صورة الغرض الحقيقية -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="125dp"
+        android:background="#F6F0E0">
+
+        <ImageView
+            android:id="@+id/productImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:visibility="gone"
+            android:contentDescription="صورة الغرض"/>
+
+        <!-- يظهر فقط إذا لم توجد صورة -->
+        <TextView
+            android:id="@+id/productEmoji"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="📚"
+            android:textSize="42sp"/>
+
+    </FrameLayout>
+
+    <!-- اسم الغرض -->
+    <TextView
+        android:id="@+id/productName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:text="اسم الغرض"
+        android:textColor="#245B45"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:maxLines="2"/>
+
+    <!-- فئة الغرض -->
+    <TextView
+        android:id="@+id/productCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="6dp"
+        android:paddingBottom="8dp"
+        android:text="الفئة"
+        android:textColor="#444444"
+        android:textSize="12sp"/>
+
+    <!-- زر التفاصيل -->
+    <Button
+        android:id="@+id/detailsButton"
+        android:layout_width="match_parent"
+        android:layout_height="43dp"
+        android:text="المزيد من التفاصيل"
+        android:textSize="10sp"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:backgroundTint="#245B45"/>
+
+</LinearLayout>

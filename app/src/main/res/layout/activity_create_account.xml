@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/backgroundimage1"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="20dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="23dp"
+            android:background="#F5EBDD">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Anchor"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#245B45"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="إنشاء حساب جديد"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="#26352D"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="انضم إلى مجتمع Anchor وابدأ المشاركة"
+                android:textSize="13sp"
+                android:textColor="#777777"
+                android:layout_marginBottom="22dp"/>
+
+            <EditText
+                android:id="@+id/firstNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:hint="الاسم الأول"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:background="#FFFFFF"
+                android:textColor="#245B45"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/lastNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:hint="اسم العائلة"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:background="#FFFFFF"
+                android:textColor="#245B45"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/registerEmailInput"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:hint="البريد الإلكتروني"
+                android:inputType="textEmailAddress"
+                android:padding="12dp"
+                android:background="#FFFFFF"
+                android:textColor="#245B45"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/registerPasswordInput"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:hint="كلمة المرور"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:background="#FFFFFF"
+                android:textColor="#245B45"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اختر مدرستك"
+                android:textColor="#245B45"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginBottom="8dp"/>
+
+            <Spinner
+                android:id="@+id/schoolSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:background="#FFFFFF"
+                android:padding="8dp"
+                android:layout_marginBottom="22dp"/>
+
+            <Button
+                android:id="@+id/createAccountButton"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="إنشاء الحساب"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#245B45"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:layoutDirection="rtl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- الشريط الأخضر -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#388061"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ابحث عن غرضك"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"
+                    android:layout_marginTop="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="اعثر على الأدوات المدرسية التي تحتاج إليها"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"/>
+
+            </LinearLayout>
+
+            <!-- محتويات الصفحة -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <!-- مربع البحث -->
+                <EditText
+                    android:id="@+id/searchInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:background="#FFFFFF"
+                    android:hint="اكتب اسم الغرض أو وصفه..."
+                    android:inputType="textCapSentences|text"
+                    android:imeOptions="actionSearch"
+                    android:padding="12dp"
+                    android:textColor="#26352B"
+                    android:textColorHint="#888888"
+                    android:textSize="15sp"
+                    android:gravity="center_vertical|start"
+                    android:textDirection="firstStrong"
+                    android:layoutDirection="rtl"/>
+
+                <!-- عنوان الفئات -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="فئات الأغراض"
+                    android:textColor="#245B45"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="22dp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- الفئات -->
+                <RadioGroup
+                    android:id="@+id/categoryGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="right">
+
+                    <RadioButton
+                        android:id="@+id/catAll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:checked="true"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="الكل"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                    <RadioButton
+                        android:id="@+id/catBooks"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="الكتب"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                    <RadioButton
+                        android:id="@+id/catNotebooks"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="الدفاتر"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                    <RadioButton
+                        android:id="@+id/catStationery"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="القرطاسية"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                    <RadioButton
+                        android:id="@+id/catClothes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="الملابس المدرسية"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                    <RadioButton
+                        android:id="@+id/catBags"
+                        android:layout_width="wrap_content"
+                        android:layout_height="46dp"
+                        android:background="@drawable/category_chip"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:paddingStart="22dp"
+                        android:paddingEnd="22dp"
+                        android:text="الحقائب"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="3dp"/>
+
+                </RadioGroup>
+
+                <!-- الصف الدراسي -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الصف الدراسي"
+                    android:textColor="#245B45"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="#FFFFFF"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:gravity="center_vertical">
+
+                    <Spinner
+                        android:id="@+id/gradeSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:backgroundTint="#245B45"/>
+
+                </LinearLayout>
+
+                <!-- زر البحث -->
+                <Button
+                    android:id="@+id/searchButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="18dp"
+                    android:text="عرض النتائج"
+                    android:textSize="17sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#245B45"/>
+
+                <!-- عنوان النتائج -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="نتائج البحث"
+                    android:textColor="#245B45"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="26dp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- عدد النتائج -->
+                <TextView
+                    android:id="@+id/resultsCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#526157"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- رسالة عدم وجود نتائج -->
+                <TextView
+                    android:id="@+id/emptyMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="لم يتم العثور على أغراض مطابقة لبحثك"
+                    android:textColor="#555555"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:padding="25dp"
+                    android:visibility="gone"/>
+
+                <!-- قائمة المنتجات الجديدة -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/resultsRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:clipToPadding="false"
+                    android:paddingBottom="12dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

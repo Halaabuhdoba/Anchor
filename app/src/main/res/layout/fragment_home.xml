@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:fillViewport="true"
+        android:layoutDirection="rtl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/transparent">
+
+            <!-- الشريط الأخضر العلوي -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#388061"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الملف الشخصي"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"
+                    android:layout_marginTop="30dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="تابع بيانات حسابك وأغراضك التي تبرعت بها"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- محتويات الصفحة -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <!-- زر تسجيل الخروج -->
+                <Button
+                    android:id="@+id/logoutButton"
+                    android:layout_width="200dp"
+                    android:layout_height="55dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="25dp"
+                    android:text="تسجيل الخروج"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#388061" />
+
+
+                <!-- بطاقة معلومات الحساب -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:elevation="2dp"
+                    android:padding="15dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="👤"
+                        android:textSize="42sp"
+                        android:gravity="center"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- الاسم -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="الاسم"
+                        android:textColor="#245B45"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/profileName"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="اسم الطالب"
+                        android:textColor="#245B45"
+                        android:textSize="15sp"
+                        android:gravity="center_vertical"
+                        android:padding="12dp"
+                        android:background="#F6F0E0"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- البريد الإلكتروني -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="البريد الإلكتروني"
+                        android:textColor="#245B45"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/profileEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="البريد المدرسي"
+                        android:textColor="#245B45"
+                        android:textSize="15sp"
+                        android:gravity="center_vertical"
+                        android:padding="12dp"
+                        android:background="#F6F0E0"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- المدرسة -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="المدرسة"
+                        android:textColor="#245B45"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/profileSchool"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="اسم المدرسة"
+                        android:textColor="#245B45"
+                        android:textSize="15sp"
+                        android:gravity="center_vertical"
+                        android:padding="12dp"
+                        android:background="#F6F0E0" />
+
+                </LinearLayout>
+
+                <!-- مسافة بين القسمين -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="18dp" />
+
+                <!-- قسم التبرعات -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="أغراضي التي تبرعت بها"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/category_chip"
+                    android:paddingStart="22dp"
+                    android:paddingEnd="22dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- قائمة التبرعات -->
+                <LinearLayout
+                    android:id="@+id/donationsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:elevation="2dp"
+                    android:padding="15dp">
+
+                    <TextView
+                        android:id="@+id/emptyDonations"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="لم تقم بإضافة أي أغراض للتبرع حتى الآن."
+                        android:textColor="#666666"
+                        android:textSize="15sp"
+                        android:gravity="center"
+                        android:padding="18dp" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>
